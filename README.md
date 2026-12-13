@@ -37,3 +37,4 @@ npm install -g wrangler
 wrangler dev      # http://localhost:8787
 wrangler deploy   # yayına al
 ```
+
