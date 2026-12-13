@@ -1,6 +1,6 @@
 # Hakan On Road — Motovlog Sitesi
 
-`hakanonroad` Worker'ının kaynak kodu. Site tamamen statik: `public/` klasöründeki dosyalar yayınlanır.
+`hakanonroad` Worker'ının kaynak kodu. Site tamamen statik: `public/` klasöründeki    dosyalar yayınlanır.
 
 ## Dosyalar
 
