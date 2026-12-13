@@ -1,0 +1,11 @@
+{
+  // Worker adı, Cloudflare panelindeki Worker adıyla AYNI olmalı.
+  "name": "hakanonroad",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public"
+  },
+  "observability": {
+    "enabled": true
+  }
+}
