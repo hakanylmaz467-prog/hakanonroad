@@ -32,6 +32,10 @@ Aynı yöntem `styles.css` ve `script.js` için de geçerli.
 
 ## Yerel geliştirme (isteğe bağlı)
 
+
+
+
+
 ```bash
 npm install -g wrangler
 wrangler dev      # http://localhost:8787
